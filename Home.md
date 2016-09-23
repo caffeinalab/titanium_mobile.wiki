@@ -7,7 +7,7 @@ The naming of the SDK is `[ORIGINALVERSION].CAFFEINA-[REVISION]`. The URL of eac
 Each *revision* version has its own branch named `MAJ_MN_REV_CAFFEINA` and its checkout-ed from the respective branch (`MAJ_MIN_X`) at its tag `MAJ_MIN_REV_GA`.
 Each `patch` appends `-PATCH` (incremental, from `1`) to the version.
 
-#### Please note that all features added / issues fixed in a previous release are kept in the newest versions.*
+#### Please note that all features added / issues fixed in a previous release are kept in the newest versions
 
 --
 
