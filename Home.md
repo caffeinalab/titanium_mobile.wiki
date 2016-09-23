@@ -1,5 +1,3 @@
-# Caffeina Titanium Mobile SDK
-
 We provide a pre-built SDK with new features of bugfixes in the meantime that Appceleator approves our PR.
 
 The naming of the SDK is `[ORIGINALVERSION.CAFFEINA-REVISION`
