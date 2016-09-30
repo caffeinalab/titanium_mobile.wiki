@@ -20,13 +20,13 @@ Each `patch` appends `-PATCH` (incremental, from `1`) to the version.
 
 # Changelog
 
-## 5.5.1-CAFFEINA-1 (30 Sep 2016)
+## 5.5.1.CAFFEINA-1 (30 Sep 2016)
 
 ### Issues closed
 
 * Android: problems in webview since 5.4.0 [https://jira.appcelerator.org/browse/TIMOB-23968](https://jira.appcelerator.org/browse/TIMOB-23968)
 
-## 5.5.0-CAFFEINA-1 (29 Sep 2016)
+## 5.5.0.CAFFEINA-1 (29 Sep 2016)
 
 ### New features
 
