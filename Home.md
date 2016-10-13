@@ -24,7 +24,7 @@ Each `patch` appends `-PATCH` (incremental, from `1`) to the version.
 
 ### Issues closed
 
-* Android: problems in webview since 5.4.0 [https://jira.appcelerator.org/browse/TIMOB-23968](https://jira.appcelerator.org/browse/TIMOB-23968)
+* Android: problems in webview since 5.4.0 [https://jira.appcelerator.org/browse/TIMOB-23968](https://jira.appcelerator.org/browse/TIMOB-23968) - `e84b0b18ca52943fd809e336a299f015acd5ff6b`
 
 ## 5.5.0.CAFFEINA-1 (29 Sep 2016)
 
