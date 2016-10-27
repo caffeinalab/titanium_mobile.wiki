@@ -13,12 +13,19 @@ Each `patch` appends `-PATCH` (incremental, from `1`) to the version.
 
 # List of SDK
 
+* [5.5.1.CAFFEINA-2](https://s3-eu-west-1.amazonaws.com/caffeina/tisdk/mobilesdk-5.5.1.CAFFEINA-2-osx.zip)
 * [5.5.1.CAFFEINA-1](https://s3-eu-west-1.amazonaws.com/caffeina/tisdk/mobilesdk-5.5.1.CAFFEINA-1-osx.zip)
 * [5.5.0.CAFFEINA-1](https://s3-eu-west-1.amazonaws.com/caffeina/tisdk/mobilesdk-5.5.0.CAFFEINA-1-osx.zip)
 * [5.2.2.CAFFEINA-1](https://s3-eu-west-1.amazonaws.com/caffeina/tisdk/mobilesdk-5.2.2.CAFFEINA-1-osx.zip)
 * [5.2.2.CAFFEINA-3](https://s3-eu-west-1.amazonaws.com/caffeina/tisdk/mobilesdk-5.2.2.CAFFEINA-3-osx.zip)
 
 # Changelog
+
+## 5.5.1.CAFFEINA-2 (27 Oct 2016)
+
+### New features
+
+* iOS: Add LineHeight property for AttributedString [https://jira.appcelerator.org/browse/AC-4583](https://jira.appcelerator.org/browse/AC-4583) - `311b203384a7dd3a7928fbefe65660860e431d38`
 
 ## 5.5.1.CAFFEINA-1 (30 Sep 2016)
 
