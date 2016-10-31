@@ -25,13 +25,16 @@ Each `patch` appends `-PATCH` (incremental, from `1`) to the version.
 
 ### New features
 
-* iOS: Add LineHeight property for AttributedString [https://jira.appcelerator.org/browse/AC-4583](https://jira.appcelerator.org/browse/AC-4583) - `311b203384a7dd3a7928fbefe65660860e431d38`
+* iOS: Add LineHeight property for AttributedString [https://jira.appcelerator.org/browse/AC-4583](https://jira.appcelerator.org/browse/AC-4583)
+### Issues closed
+
+* iOS: Label doesn't fire link event correctl [https://jira.appcelerator.org/browse/AC-4587](https://jira.appcelerator.org/browse/AC-4587)
 
 ## 5.5.1.CAFFEINA-1 (30 Sep 2016)
 
 ### Issues closed
 
-* Android: problems in webview since 5.4.0 [https://jira.appcelerator.org/browse/TIMOB-23968](https://jira.appcelerator.org/browse/TIMOB-23968) - `e84b0b18ca52943fd809e336a299f015acd5ff6b`
+* Android: problems in webview since 5.4.0 [https://jira.appcelerator.org/browse/TIMOB-23968](https://jira.appcelerator.org/browse/TIMOB-23968)
 
 ## 5.5.0.CAFFEINA-1 (29 Sep 2016)
 
