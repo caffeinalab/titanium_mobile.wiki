@@ -26,6 +26,7 @@ Each `patch` appends `-PATCH` (incremental, from `1`) to the version.
 ### New features
 
 * iOS: Add LineHeight property for AttributedString [https://jira.appcelerator.org/browse/AC-4583](https://jira.appcelerator.org/browse/AC-4583)
+
 ### Issues closed
 
 * iOS: Label doesn't fire link event correctl [https://jira.appcelerator.org/browse/AC-4587](https://jira.appcelerator.org/browse/AC-4587)
