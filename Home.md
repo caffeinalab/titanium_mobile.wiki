@@ -13,7 +13,7 @@ Each `patch` appends `-PATCH` (incremental, from `1`) to the version.
 
 # List of SDK
 
-* [5.5.1.CAFFEINA-2](https://s3-eu-west-1.amazonaws.com/caffeina/tisdk/mobilesdk-5.5.1.CAFFEINA-2-osx.zip)
+* [5.5.1.CAFFEINA-2](https://s3-eu-west-1.amazonaws.com/caffeina/tisdk/mobilesdk-5.5.1.CAFFEINA-2-osx.zip) - BETA
 * [5.5.1.CAFFEINA-1](https://s3-eu-west-1.amazonaws.com/caffeina/tisdk/mobilesdk-5.5.1.CAFFEINA-1-osx.zip)
 * [5.5.0.CAFFEINA-1](https://s3-eu-west-1.amazonaws.com/caffeina/tisdk/mobilesdk-5.5.0.CAFFEINA-1-osx.zip)
 * [5.2.2.CAFFEINA-1](https://s3-eu-west-1.amazonaws.com/caffeina/tisdk/mobilesdk-5.2.2.CAFFEINA-1-osx.zip)
@@ -21,7 +21,7 @@ Each `patch` appends `-PATCH` (incremental, from `1`) to the version.
 
 # Changelog
 
-## 5.5.1.CAFFEINA-2 (27 Oct 2016)
+## 5.5.1.CAFFEINA-2 (*Releasing*)
 
 ### New features
 
