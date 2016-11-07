@@ -11,9 +11,12 @@ Each `patch` appends `-PATCH` (incremental, from `1`) to the version.
 
 --
 
+# Current SDK in Development
+
+* [5.5.1.CAFFEINA-2](https://s3-eu-west-1.amazonaws.com/caffeina/tisdk/mobilesdk-5.5.1.CAFFEINA-2-osx.zip)
+
 # List of SDK
 
-* [5.5.1.CAFFEINA-2](https://s3-eu-west-1.amazonaws.com/caffeina/tisdk/mobilesdk-5.5.1.CAFFEINA-2-osx.zip) - BETA
 * [5.5.1.CAFFEINA-1](https://s3-eu-west-1.amazonaws.com/caffeina/tisdk/mobilesdk-5.5.1.CAFFEINA-1-osx.zip)
 * [5.5.0.CAFFEINA-1](https://s3-eu-west-1.amazonaws.com/caffeina/tisdk/mobilesdk-5.5.0.CAFFEINA-1-osx.zip)
 * [5.2.2.CAFFEINA-1](https://s3-eu-west-1.amazonaws.com/caffeina/tisdk/mobilesdk-5.2.2.CAFFEINA-1-osx.zip)
@@ -21,11 +24,12 @@ Each `patch` appends `-PATCH` (incremental, from `1`) to the version.
 
 # Changelog
 
-## 5.5.1.CAFFEINA-2 (*Releasing*)
+## 5.5.1.CAFFEINA-2
 
 ### New features
 
 * iOS: Implementing ParagraphStyle Ti.UI.AttributedString [https://jira.appcelerator.org/browse/AC-4583](https://jira.appcelerator.org/browse/AC-4583)
+* iOS: Exposing keyboardDisplayRequiresUserAction [https://jira.appcelerator.org/browse/TIMOB-24110](https://jira.appcelerator.org/browse/TIMOB-24110)
 
 ### Issues closed
 
