@@ -13,16 +13,24 @@ Each `patch` appends `-PATCH` (incremental, from `1`) to the version.
 
 # Current SDK in Development
 
-* [5.5.1.CAFFEINA-2](https://s3-eu-west-1.amazonaws.com/caffeina/tisdk/mobilesdk-5.5.1.CAFFEINA-2-osx.zip)
+None.
 
 # List of SDK
 
+* [6.0.0.CAFFEINA-1](https://s3-eu-west-1.amazonaws.com/caffeina/tisdk/mobilesdk-6.0.0.CAFFEINA-1-osx.zip)
+* [5.5.1.CAFFEINA-2](https://s3-eu-west-1.amazonaws.com/caffeina/tisdk/mobilesdk-5.5.1.CAFFEINA-2-osx.zip)
 * [5.5.1.CAFFEINA-1](https://s3-eu-west-1.amazonaws.com/caffeina/tisdk/mobilesdk-5.5.1.CAFFEINA-1-osx.zip)
 * [5.5.0.CAFFEINA-1](https://s3-eu-west-1.amazonaws.com/caffeina/tisdk/mobilesdk-5.5.0.CAFFEINA-1-osx.zip)
 * [5.2.2.CAFFEINA-1](https://s3-eu-west-1.amazonaws.com/caffeina/tisdk/mobilesdk-5.2.2.CAFFEINA-1-osx.zip)
 * [5.2.2.CAFFEINA-3](https://s3-eu-west-1.amazonaws.com/caffeina/tisdk/mobilesdk-5.2.2.CAFFEINA-3-osx.zip)
 
 # Changelog
+
+## 6.0.0.CAFFEINA-1
+
+### Issues closed
+
+* iOS: Multiple Webviews with same local URL does not inject Titanium XHR bridge properly [https://jira.appcelerator.org/browse/TIMOB-24259](https://jira.appcelerator.org/browse/TIMOB-24259)
 
 ## 5.5.1.CAFFEINA-2
 
