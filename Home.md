@@ -26,13 +26,13 @@ None.
 
 # Changelog
 
-## 6.0.0.CAFFEINA-1
+## 6.0.0.CAFFEINA-1 (11 Jan 2017)
 
 ### Issues closed
 
 * iOS: Multiple Webviews with same local URL does not inject Titanium XHR bridge properly [https://jira.appcelerator.org/browse/TIMOB-24259](https://jira.appcelerator.org/browse/TIMOB-24259)
 
-## 5.5.1.CAFFEINA-2
+## 5.5.1.CAFFEINA-2 (7 Nov 2016)
 
 ### New features
 
