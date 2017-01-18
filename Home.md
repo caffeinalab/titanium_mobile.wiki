@@ -36,6 +36,10 @@ None.
 
 * iOS: Multiple Webviews with same local URL does not inject Titanium XHR bridge properly [https://jira.appcelerator.org/browse/TIMOB-24259](https://jira.appcelerator.org/browse/TIMOB-24259)
 
+### Not ported features
+
+* Refactored calendar module
+
 ## 5.5.1.CAFFEINA-2 (7 Nov 2016)
 
 ### New features
