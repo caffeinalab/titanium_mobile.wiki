@@ -28,6 +28,10 @@ None.
 
 ## 6.0.0.CAFFEINA-1 (11 Jan 2017)
 
+### New Features
+
+* iOS / Android: Expose aspectFill option to Ti.UI.ImageView [https://jira.appcelerator.org/browse/AC-4734](https://jira.appcelerator.org/browse/AC-4734)
+
 ### Issues closed
 
 * iOS: Multiple Webviews with same local URL does not inject Titanium XHR bridge properly [https://jira.appcelerator.org/browse/TIMOB-24259](https://jira.appcelerator.org/browse/TIMOB-24259)
