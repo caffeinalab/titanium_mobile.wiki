@@ -26,7 +26,7 @@ None.
 
 # Changelog
 
-## 6.0.0.CAFFEINA-1 (11 Jan 2017)
+## 6.0.0.CAFFEINA-1 (18 Jan 2017)
 
 ### New Features
 
