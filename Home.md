@@ -65,6 +65,12 @@ None.
 
 * Empty Entitlements when building for dist-adhoc or dist-appstore - [https://github.com/appcelerator/titanium_mobile/pull/8403](https://github.com/appcelerator/titanium_mobile/pull/8403)
 
+## 5.2.2.CAFFEINA-3 (24 Aug 2016)
+
+### New features
+
+* Refactored calendar module - [https://jira.appcelerator.org/browse/AC-3654](https://jira.appcelerator.org/browse/AC-3654)
+
 ## 5.2.2.CAFFEINA-1 (3 May 2016)
 
 ### New features
@@ -76,9 +82,3 @@ None.
 * Android 6.0 (Post 5.2.0 SDK): java.io.FileNotFoundException: open failed: ENOENT (No such file or directory) - [https://jira.appcelerator.org/browse/TIMOB-20470](https://jira.appcelerator.org/browse/TIMOB-20470)
 * Android 6.0: writing to applicationDataDirectory fails without External storage permissions - [https://jira.appcelerator.org/browse/TIMOB-20440](https://jira.appcelerator.org/browse/TIMOB-20440)
 * iOS: Ti.App.getArguments failing after opening app from spotlight Search - [https://jira.appcelerator.org/browse/TIMOB-20183](https://jira.appcelerator.org/browse/TIMOB-20183)
-
-## 5.2.2.CAFFEINA-3 (24 Aug 2016)
-
-### New features
-
-* Refactored calendar module - [https://jira.appcelerator.org/browse/AC-3654](https://jira.appcelerator.org/browse/AC-3654)
