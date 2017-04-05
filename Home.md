@@ -36,7 +36,9 @@ None.
 
 * iOS: Multiple Webviews with same local URL does not inject Titanium XHR bridge properly [https://jira.appcelerator.org/browse/TIMOB-24259](https://jira.appcelerator.org/browse/TIMOB-24259)
 
-* Android: Fixed Android module compliation [https://github.com/caffeinalab/titanium_mobile/commit/cda2436cae5fd55f909e7a006ff68ed285a12362](https://github.com/caffeinalab/titanium_mobile/commit/cda2436cae5fd55f909e7a006ff68ed285a12362)
+* Android: Fixed Android module compilation [https://github.com/caffeinalab/titanium_mobile/commit/cda2436cae5fd55f909e7a006ff68ed285a12362](https://github.com/caffeinalab/titanium_mobile/commit/cda2436cae5fd55f909e7a006ff68ed285a12362)
+
+* Android ImageView quality (gradient banding) [https://jira.appcelerator.org/browse/TIMOB-24465](https://jira.appcelerator.org/browse/TIMOB-24465)
 
 ### Not ported features
 
