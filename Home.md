@@ -17,6 +17,7 @@ None.
 
 # List of SDK
 
+* [6.0.4.CAFFEINA-1](https://s3-eu-west-1.amazonaws.com/caffeina/tisdk/mobilesdk-6.0.4.CAFFEINA-1-osx.zip)
 * [6.0.0.CAFFEINA-1](https://s3-eu-west-1.amazonaws.com/caffeina/tisdk/mobilesdk-6.0.0.CAFFEINA-1-osx.zip)
 * [5.5.1.CAFFEINA-2](https://s3-eu-west-1.amazonaws.com/caffeina/tisdk/mobilesdk-5.5.1.CAFFEINA-2-osx.zip)
 * [5.5.1.CAFFEINA-1](https://s3-eu-west-1.amazonaws.com/caffeina/tisdk/mobilesdk-5.5.1.CAFFEINA-1-osx.zip)
@@ -25,6 +26,10 @@ None.
 * [5.2.2.CAFFEINA-3](https://s3-eu-west-1.amazonaws.com/caffeina/tisdk/mobilesdk-5.2.2.CAFFEINA-3-osx.zip)
 
 # Changelog
+
+## 6.0.0.CAFFEINA-1 (18 Apr 2017)
+
+Merged 6_0_X branch.
 
 ## 6.0.0.CAFFEINA-1 (18 Jan 2017)
 
