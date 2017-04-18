@@ -4,16 +4,12 @@ We provide a pre-built SDK with new features of bugfixes in the meantime that Ap
 
 The naming of the SDK is `[ORIGINALVERSION].CAFFEINA-[REVISION]`. The URL of each build is `https://s3-eu-west-1.amazonaws.com/caffeina/tisdk/mobilesdk-[SDK]-osx.zip`
 
-Each *revision* version has its own branch named `MAJ_MN_REV_CAFFEINA` and its checkout-ed from the respective branch (`MAJ_MIN_X`) at its tag `MAJ_MIN_REV_GA`.
+Each *revision* version has its own branch named `MAJ_MIN_X_CAFFEINA` and its checkout-ed from the respective branch (`MAJ_MIN_X`) at its tag `MAJ_MIN_REV_GA`.
 Each `patch` appends `-PATCH` (incremental, from `1`) to the version.
 
 #### Please note that all features added / issues fixed in a previous release are kept in the newest versions
 
 --
-
-# Current SDK in Development
-
-None.
 
 # List of SDK
 
@@ -27,7 +23,7 @@ None.
 
 # Changelog
 
-## 6.0.0.CAFFEINA-1 (18 Apr 2017)
+## 6.0.4.CAFFEINA-1 (18 Apr 2017)
 
 Merged 6_0_X branch.
 
