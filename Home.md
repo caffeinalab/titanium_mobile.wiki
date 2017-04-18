@@ -29,8 +29,7 @@ Merged 6_0_X branch.
 
 ### New Features
 
-* Added `willclose` event to window which is triggered before the window is closed
-* Added `heightMultiply` property to label. Defines label vertical padding to give space to exceeding characters
+* iOS: Added `willclose` event to window which is triggered before the window is closed [https://github.com/caffeinalab/titanium_mobile/commit/3e899e66468158c34486abc2101015e85872d3ee](https://github.com/caffeinalab/titanium_mobile/commit/3e899e66468158c34486abc2101015e85872d3ee)
 
 ## 6.0.0.CAFFEINA-1 (18 Jan 2017)
 
@@ -38,13 +37,15 @@ Merged 6_0_X branch.
 
 * iOS / Android: Expose aspectFill option to Ti.UI.ImageView [https://jira.appcelerator.org/browse/AC-4734](https://jira.appcelerator.org/browse/AC-4734)
 
+* iOS: Added `heightMultiply` property to label. Defines label vertical padding to give space to exceeding characters[https://github.com/caffeinalab/titanium_mobile/commit/3d835f56b7c059c80432867cd88b16b9fcde7868](https://github.com/caffeinalab/titanium_mobile/commit/3d835f56b7c059c80432867cd88b16b9fcde7868)
+
 ### Issues closed
 
 * iOS: Multiple Webviews with same local URL does not inject Titanium XHR bridge properly [https://jira.appcelerator.org/browse/TIMOB-24259](https://jira.appcelerator.org/browse/TIMOB-24259)
 
 * Android: Fixed Android module compilation [https://github.com/caffeinalab/titanium_mobile/commit/cda2436cae5fd55f909e7a006ff68ed285a12362](https://github.com/caffeinalab/titanium_mobile/commit/cda2436cae5fd55f909e7a006ff68ed285a12362)
 
-* Android ImageView quality (gradient banding) [https://jira.appcelerator.org/browse/TIMOB-24465](https://jira.appcelerator.org/browse/TIMOB-24465)
+* Android: ImageView quality (gradient banding) [https://jira.appcelerator.org/browse/TIMOB-24465](https://jira.appcelerator.org/browse/TIMOB-24465)
 
 ### Not ported features
 
