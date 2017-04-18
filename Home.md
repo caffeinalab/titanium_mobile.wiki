@@ -27,6 +27,11 @@ Each `patch` appends `-PATCH` (incremental, from `1`) to the version.
 
 Merged 6_0_X branch.
 
+### New Features
+
+* Added `willclose` event to window which is triggered before the window is closed
+* Added `heightMultiply` property to label. Defines label vertical padding to give space to exceeding characters
+
 ## 6.0.0.CAFFEINA-1 (18 Jan 2017)
 
 ### New Features
