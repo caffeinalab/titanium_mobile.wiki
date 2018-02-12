@@ -31,6 +31,10 @@ Merged 6_0_X branch.
 
 * iOS: Added `willclose` event to window which is triggered before the window is closed [https://github.com/caffeinalab/titanium_mobile/commit/3e899e66468158c34486abc2101015e85872d3ee](https://github.com/caffeinalab/titanium_mobile/commit/3e899e66468158c34486abc2101015e85872d3ee)
 
+### Not ported previous features
+
+* Refactored calendar module
+
 ## 6.0.0.CAFFEINA-1 (18 Jan 2017)
 
 ### New Features
@@ -47,7 +51,7 @@ Merged 6_0_X branch.
 
 * Android: ImageView quality (gradient banding) [https://jira.appcelerator.org/browse/TIMOB-24465](https://jira.appcelerator.org/browse/TIMOB-24465)
 
-### Not ported features
+### Not ported previous features
 
 * Refactored calendar module
 
