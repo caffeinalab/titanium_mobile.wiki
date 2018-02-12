@@ -30,8 +30,8 @@ Merged 6_3_X branch.
 
 ### New Features
 
+* Android: Refresh `image` property on view recycle [https://github.com/caffeinalab/titanium_mobile/commit/4b86f9e8abdf39c8f2e2718c25b545054292e722](https://github.com/caffeinalab/titanium_mobile/commit/4b86f9e8abdf39c8f2e2718c25b545054292e722)
 * Updated node_modules
-* Android: Refresh `image` property on view recycle
 
 ### Not ported previous features
 
