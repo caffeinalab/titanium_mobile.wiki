@@ -13,6 +13,8 @@ Please note that all features added / issues fixed in a previous release are kep
 
 # List of SDK
 
+* [6.3.0.CAFFEINA-2](https://s3-eu-west-1.amazonaws.com/caffeina/tisdk/mobilesdk-6.3.0.CAFFEINA-2-osx.zip)
+* [6.2.3.CAFFEINA-1](https://s3-eu-west-1.amazonaws.com/caffeina/tisdk/mobilesdk-6.2.3.CAFFEINA-1-osx.zip)
 * [6.0.4.CAFFEINA-1](https://s3-eu-west-1.amazonaws.com/caffeina/tisdk/mobilesdk-6.0.4.CAFFEINA-1-osx.zip)
 * [6.0.0.CAFFEINA-1](https://s3-eu-west-1.amazonaws.com/caffeina/tisdk/mobilesdk-6.0.0.CAFFEINA-1-osx.zip)
 * [5.5.1.CAFFEINA-2](https://s3-eu-west-1.amazonaws.com/caffeina/tisdk/mobilesdk-5.5.1.CAFFEINA-2-osx.zip)
@@ -22,6 +24,30 @@ Please note that all features added / issues fixed in a previous release are kep
 * [5.2.2.CAFFEINA-3](https://s3-eu-west-1.amazonaws.com/caffeina/tisdk/mobilesdk-5.2.2.CAFFEINA-3-osx.zip)
 
 # Changelog
+## 6.3.0.CAFFEINA-2 (9 Feb 2018)
+
+Merged 6_3_X branch.
+
+### New Features
+
+* Updated node_modules
+* Android: Refresh `image` property on view recycle
+
+### Not ported previous features
+
+* Refactored calendar module
+
+## 6.2.3.CAFFEINA-1 (16 Oct 2017)
+
+Merged 6_2_X branch.
+
+### New Features
+
+No added features
+
+### Not ported previous features
+
+* Refactored calendar module
 
 ## 6.0.4.CAFFEINA-1 (18 Apr 2017)
 
