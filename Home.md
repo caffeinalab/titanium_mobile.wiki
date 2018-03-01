@@ -13,6 +13,7 @@ Please note that all features added / issues fixed in a previous release are kep
 
 # List of SDK
 
+* [6.3.1.CAFFEINA-1](https://s3-eu-west-1.amazonaws.com/caffeina/tisdk/mobilesdk-6.3.1.CAFFEINA-1-osx.zip)
 * [6.3.0.CAFFEINA-2](https://s3-eu-west-1.amazonaws.com/caffeina/tisdk/mobilesdk-6.3.0.CAFFEINA-2-osx.zip)
 * [6.2.3.CAFFEINA-1](https://s3-eu-west-1.amazonaws.com/caffeina/tisdk/mobilesdk-6.2.3.CAFFEINA-1-osx.zip)
 * [6.0.4.CAFFEINA-1](https://s3-eu-west-1.amazonaws.com/caffeina/tisdk/mobilesdk-6.0.4.CAFFEINA-1-osx.zip)
@@ -24,6 +25,21 @@ Please note that all features added / issues fixed in a previous release are kep
 * [5.2.2.CAFFEINA-3](https://s3-eu-west-1.amazonaws.com/caffeina/tisdk/mobilesdk-5.2.2.CAFFEINA-3-osx.zip)
 
 # Changelog
+## 6.3.1.CAFFEINA-1 (1 Mar 2018)
+
+Merged 6_3_X branch.
+
+### New Features
+
+* Android: When Main Window closed by exitOnClose=true, if try to relaunch,`AssetManager is null`error is shown [https://jira.appcelerator.org/browse/AC-5345](https://jira.appcelerator.org/browse/AC-5345)
+[https://github.com/appcelerator/titanium_mobile/pull/9711](https://github.com/appcelerator/titanium_mobile/pull/9711)
+
+[https://github.com/appcelerator/titanium_mobile/commit/6b311b990f80e041d874d5a9580a5e0d321e4bb1](https://github.com/appcelerator/titanium_mobile/commit/6b311b990f80e041d874d5a9580a5e0d321e4bb1)
+
+### Not ported previous features
+
+* Refactored calendar module
+
 ## 6.3.0.CAFFEINA-2 (9 Feb 2018)
 
 Merged 6_3_X branch.
