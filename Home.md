@@ -35,6 +35,8 @@ Please note that all features added / issues fixed in a previous release are kep
 
 * iOS: Added `willclose` event to window which is triggered before the window is closed [https://github.com/caffeinalab/titanium_mobile/commit/3e899e66468158c34486abc2101015e85872d3ee](https://github.com/caffeinalab/titanium_mobile/commit/3e899e66468158c34486abc2101015e85872d3ee)
 
+* iOS / Android: Expose aspectFill option to Ti.UI.ImageView [https://jira.appcelerator.org/browse/AC-4734](https://jira.appcelerator.org/browse/AC-4734)
+
 ### Not ported previous features
 
 * Refactored calendar module
