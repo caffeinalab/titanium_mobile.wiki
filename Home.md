@@ -25,6 +25,20 @@ Please note that all features added / issues fixed in a previous release are kep
 * [5.2.2.CAFFEINA-3](https://s3-eu-west-1.amazonaws.com/caffeina/tisdk/mobilesdk-5.2.2.CAFFEINA-3-osx.zip)
 
 # Changelog
+## 7.1.1.CAFFEINA-1 (TBA)
+
+### Issues closed
+
+* iOS: Ti.UI.VideoPlayer ignores changes to the "scalingMode" property [https://jira.appcelerator.org/browse/TIMOB-25916](https://jira.appcelerator.org/browse/TIMOB-25916)
+
+### Ported Previous Features
+
+* iOS: Added `willclose` event to window which is triggered before the window is closed [https://github.com/caffeinalab/titanium_mobile/commit/3e899e66468158c34486abc2101015e85872d3ee](https://github.com/caffeinalab/titanium_mobile/commit/3e899e66468158c34486abc2101015e85872d3ee)
+
+### Not ported previous features
+
+* Refactored calendar module
+
 ## 6.3.1.CAFFEINA-1 (1 Mar 2018)
 
 Merged 6_3_X branch.
