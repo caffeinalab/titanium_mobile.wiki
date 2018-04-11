@@ -37,7 +37,7 @@ Please note that all features added / issues fixed in a previous release are kep
 
 * iOS / Android: Expose aspectFill option to Ti.UI.ImageView [https://jira.appcelerator.org/browse/AC-4734](https://jira.appcelerator.org/browse/AC-4734)
 
-* iOS: Added heightMultiply property to label. Defines label vertical padding to give space to exceeding charactershttps://github.com/caffeinalab/titanium_mobile/commit/3d835f56b7c059c80432867cd88b16b9fcde7868
+* iOS: Added heightMultiply property to label. Defines label vertical padding to give space to exceeding characters https://github.com/caffeinalab/titanium_mobile/commit/3d835f56b7c059c80432867cd88b16b9fcde7868
 
 ### Not ported previous features
 
