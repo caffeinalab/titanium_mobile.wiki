@@ -39,6 +39,8 @@ Please note that all features added / issues fixed in a previous release are kep
 
 * iOS: Added heightMultiply property to label. Defines label vertical padding to give space to exceeding characters https://github.com/caffeinalab/titanium_mobile/commit/3d835f56b7c059c80432867cd88b16b9fcde7868
 
+* iOS: Implementing ParagraphStyle Ti.UI.AttributedString https://jira.appcelerator.org/browse/AC-4583
+
 ### Not ported previous features
 
 * Refactored calendar module
