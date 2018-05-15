@@ -13,7 +13,7 @@ Please note that all features added / issues fixed in a previous release are kep
 
 # List of SDK
 
-* [7.1.1.CAFFEINA-1](https://s3-eu-west-1.amazonaws.com/caffeina/tisdk/mobilesdk-7.1.1.CAFFEINA-1-osx.zip)
+* [7.1.0.CAFFEINA-1](https://s3-eu-west-1.amazonaws.com/caffeina/tisdk/mobilesdk-7.1.0.CAFFEINA-1-osx.zip)
 * [6.3.1.CAFFEINA-1](https://s3-eu-west-1.amazonaws.com/caffeina/tisdk/mobilesdk-6.3.1.CAFFEINA-1-osx.zip)
 * [6.3.0.CAFFEINA-2](https://s3-eu-west-1.amazonaws.com/caffeina/tisdk/mobilesdk-6.3.0.CAFFEINA-2-osx.zip)
 * [6.2.3.CAFFEINA-1](https://s3-eu-west-1.amazonaws.com/caffeina/tisdk/mobilesdk-6.2.3.CAFFEINA-1-osx.zip)
@@ -26,7 +26,7 @@ Please note that all features added / issues fixed in a previous release are kep
 * [5.2.2.CAFFEINA-3](https://s3-eu-west-1.amazonaws.com/caffeina/tisdk/mobilesdk-5.2.2.CAFFEINA-3-osx.zip)
 
 # Changelog
-## 7.1.1.CAFFEINA-1 (11 Apr 2018)
+## 7.1.0.CAFFEINA-1 (11 Apr 2018)
 
 ### Issues closed
 
