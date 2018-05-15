@@ -13,6 +13,7 @@ Please note that all features added / issues fixed in a previous release are kep
 
 # List of SDK
 
+* [7.1.0.CAFFEINA-2](https://s3-eu-west-1.amazonaws.com/caffeina/tisdk/mobilesdk-7.1.0.CAFFEINA-2-osx.zip)
 * [7.1.0.CAFFEINA-1](https://s3-eu-west-1.amazonaws.com/caffeina/tisdk/mobilesdk-7.1.0.CAFFEINA-1-osx.zip)
 * [6.3.1.CAFFEINA-1](https://s3-eu-west-1.amazonaws.com/caffeina/tisdk/mobilesdk-6.3.1.CAFFEINA-1-osx.zip)
 * [6.3.0.CAFFEINA-2](https://s3-eu-west-1.amazonaws.com/caffeina/tisdk/mobilesdk-6.3.0.CAFFEINA-2-osx.zip)
@@ -26,6 +27,30 @@ Please note that all features added / issues fixed in a previous release are kep
 * [5.2.2.CAFFEINA-3](https://s3-eu-west-1.amazonaws.com/caffeina/tisdk/mobilesdk-5.2.2.CAFFEINA-3-osx.zip)
 
 # Changelog
+## 7.1.0.CAFFEINA-2 (15 May 2018)
+
+### Issues closed
+
+* iOS: Ti.UI.VideoPlayer ignores changes to the "scalingMode" property [https://jira.appcelerator.org/browse/TIMOB-25916](https://jira.appcelerator.org/browse/TIMOB-25916)
+
+* iOS: VideoPlayer showsControls false does if url is set after creation [https://jira.appcelerator.org/browse/TIMOB-25566](https://jira.appcelerator.org/browse/TIMOB-25566)
+
+* Android: OptionDialog not firing "click" event for cancel button like iOS [https://jira.appcelerator.org/browse/TIMOB-25919](https://jira.appcelerator.org/browse/TIMOB-25919)
+
+### Ported Previous Features
+
+* iOS: Added `willclose` event to window which is triggered before the window is closed [https://github.com/caffeinalab/titanium_mobile/commit/3e899e66468158c34486abc2101015e85872d3ee](https://github.com/caffeinalab/titanium_mobile/commit/3e899e66468158c34486abc2101015e85872d3ee)
+
+* iOS / Android: Expose aspectFill option to Ti.UI.ImageView [https://jira.appcelerator.org/browse/AC-4734](https://jira.appcelerator.org/browse/AC-4734)
+
+* iOS: Added heightMultiply property to label. Defines label vertical padding to give space to exceeding characters https://github.com/caffeinalab/titanium_mobile/commit/3d835f56b7c059c80432867cd88b16b9fcde7868
+
+* iOS: Implementing ParagraphStyle Ti.UI.AttributedString https://jira.appcelerator.org/browse/AC-4583
+
+### Not ported previous features
+
+* Refactored calendar module
+
 ## 7.1.0.CAFFEINA-1 (11 Apr 2018)
 
 ### Issues closed
