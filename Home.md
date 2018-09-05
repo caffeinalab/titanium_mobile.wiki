@@ -9,6 +9,25 @@ Each `patch` appends `-PATCH` (incremental, from `1`) to the version.
 
 Please note that all features added / issues fixed in a previous release are kept in the newest versions unless specified differently.
 
+## Create new release
+
+#### Checkout to new APPC branch
+`git checkout appc/MAJ_MIN_X`
+
+#### Create a new branch from it
+* `git checkout -b MAJ_MIN_X_CAFFEINA`
+
+#### Analize current situation and merge not-ported features
+
+Go to latest version in this guide, and one by one analize every feature/bugfix. 
+If that feature has been ported to current Appc version, then you can safely ignore.
+
+Otherwise, you've to merge the still-open pull request from our repository.
+
+`git merge origin/PR-AC-XYZ`
+
+...and resolve conflicts (this is most time-consuming part).
+
 --
 
 # List of SDK
@@ -27,6 +46,23 @@ Please note that all features added / issues fixed in a previous release are kep
 * [5.2.2.CAFFEINA-3](https://s3-eu-west-1.amazonaws.com/caffeina/tisdk/mobilesdk-5.2.2.CAFFEINA-3-osx.zip)
 
 # Changelog
+
+## 7.3.1.CAFFEINA-1 (5 Sep 2018)
+
+### Ported Previous Features
+
+* iOS: Added `willclose` event to window which is triggered before the window is closed [https://github.com/caffeinalab/titanium_mobile/commit/3e899e66468158c34486abc2101015e85872d3ee](https://github.com/caffeinalab/titanium_mobile/commit/3e899e66468158c34486abc2101015e85872d3ee)
+
+* iOS / Android: Expose aspectFill option to Ti.UI.ImageView [https://jira.appcelerator.org/browse/AC-4734](https://jira.appcelerator.org/browse/AC-4734)
+
+* iOS: Added heightMultiply property to label. Defines label vertical padding to give space to exceeding characters https://github.com/caffeinalab/titanium_mobile/commit/3d835f56b7c059c80432867cd88b16b9fcde7868
+
+* iOS: Implementing ParagraphStyle Ti.UI.AttributedString https://jira.appcelerator.org/browse/AC-4583
+
+### Not ported previous features
+
+* Refactored calendar module
+
 ## 7.1.0.CAFFEINA-2 (15 May 2018)
 
 ### Issues closed
