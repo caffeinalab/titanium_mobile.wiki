@@ -15,7 +15,7 @@ Please note that all features added / issues fixed in a previous release are kep
 `git checkout appc/MAJ_MIN_X`
 
 #### Create a new branch from it
-* `git checkout -b MAJ_MIN_X_CAFFEINA`
+`git checkout -b MAJ_MIN_X_CAFFEINA`
 
 #### Analize current situation and merge not-ported features
 
