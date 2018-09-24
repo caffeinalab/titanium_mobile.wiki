@@ -49,7 +49,7 @@ Otherwise, you've to merge the still-open pull request from our repository.
 
 # Changelog
 
-## 7.4.0.CAFFEINA-1 (5 Sep 2018)
+## 7.4.0.CAFFEINA-1 (24 Sep 2018)
 
 ### Ported Previous Features
 
