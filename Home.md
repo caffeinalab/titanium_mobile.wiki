@@ -56,7 +56,8 @@ Otherwise, you've to merge the still-open pull request from our repository.
 
 * iOS: Implementing ParagraphStyle Ti.UI.AttributedString
   - [JIRA](https://jira.appcelerator.org/browse/AC-4583)
-  - [PR](https://github.com/appcelerator/titanium_mobile/pull/8558)
+  - [Original PR](https://github.com/appcelerator/titanium_mobile/pull/8558)
+  - [Merged PR](https://github.com/appcelerator/titanium_mobile/pull/10032)
 
 ### Ported Previous Features
 
