@@ -32,6 +32,7 @@ Otherwise, you've to merge the still-open pull request from our repository.
 
 # List of SDK
 
+* [7.5.1.CAFFEINA-1](https://s3-eu-west-1.amazonaws.com/caffeina/tisdk/mobilesdk-7.5.1.CAFFEINA-1-osx.zip)
 * [7.4.0.CAFFEINA-1](https://s3-eu-west-1.amazonaws.com/caffeina/tisdk/mobilesdk-7.4.0.CAFFEINA-1-osx.zip)
 * [7.3.1.CAFFEINA-1](https://s3-eu-west-1.amazonaws.com/caffeina/tisdk/mobilesdk-7.3.1.CAFFEINA-1-osx.zip)
 * [7.1.0.CAFFEINA-2](https://s3-eu-west-1.amazonaws.com/caffeina/tisdk/mobilesdk-7.1.0.CAFFEINA-2-osx.zip)
@@ -48,6 +49,31 @@ Otherwise, you've to merge the still-open pull request from our repository.
 * [5.2.2.CAFFEINA-3](https://s3-eu-west-1.amazonaws.com/caffeina/tisdk/mobilesdk-5.2.2.CAFFEINA-3-osx.zip)
 
 # Changelog
+
+## 7.5.1.CAFFEINA-1 (14 Jan 2019)
+
+### Issues closed
+
+* iOS: Implementing ParagraphStyle Ti.UI.AttributedString
+  - [JIRA](https://jira.appcelerator.org/browse/AC-4583)
+  - [PR](https://github.com/appcelerator/titanium_mobile/pull/8558)
+
+### Ported Previous Features
+
+* iOS: Added `willclose` event to window which is triggered before the window is closed
+  - [JIRA](https://jira.appcelerator.org/browse/TIMOB-26475)
+  - [PR](https://github.com/caffeinalab/titanium_mobile/commit/3e899e66468158c34486abc2101015e85872d3ee)
+
+* iOS / Android: Expose aspectFill option to Ti.UI.ImageView
+  - [JIRA](https://jira.appcelerator.org/browse/AC-4734)
+  - [PR](https://github.com/appcelerator/titanium_mobile/pull/8755)
+
+* iOS: Added heightMultiply property to label. Defines label vertical padding to give space to exceeding characters
+  - [PR](https://github.com/caffeinalab/titanium_mobile/commit/3d835f56b7c059c80432867cd88b16b9fcde7868)
+
+### Not ported previous features
+
+* Refactored calendar module
 
 ## 7.4.0.CAFFEINA-1 (24 Sep 2018)
 
