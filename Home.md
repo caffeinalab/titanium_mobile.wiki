@@ -54,6 +54,7 @@ Otherwise, you've to merge the still-open pull request from our repository.
 ### Ported Previous Features
 
 * iOS: Added `willclose` event to window which is triggered before the window is closed [https://github.com/caffeinalab/titanium_mobile/commit/3e899e66468158c34486abc2101015e85872d3ee](https://github.com/caffeinalab/titanium_mobile/commit/3e899e66468158c34486abc2101015e85872d3ee)
+[https://jira.appcelerator.org/browse/TIMOB-26475](https://jira.appcelerator.org/browse/TIMOB-26475)
 
 * iOS / Android: Expose aspectFill option to Ti.UI.ImageView [https://jira.appcelerator.org/browse/AC-4734](https://jira.appcelerator.org/browse/AC-4734) https://github.com/appcelerator/titanium_mobile/pull/8755
 
