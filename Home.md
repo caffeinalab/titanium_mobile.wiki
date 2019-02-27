@@ -32,7 +32,7 @@ Otherwise, you've to merge the still-open pull request from our repository.
 
 # List of SDK
 
-* [7.5.1.CAFFEINA-1](https://s3-eu-west-1.amazonaws.com/caffeina/tisdk/mobilesdk-7.5.1.CAFFEINA-2-osx.zip)
+* [7.5.1.CAFFEINA-2](https://s3-eu-west-1.amazonaws.com/caffeina/tisdk/mobilesdk-7.5.1.CAFFEINA-2-osx.zip)
 * [7.5.1.CAFFEINA-1](https://s3-eu-west-1.amazonaws.com/caffeina/tisdk/mobilesdk-7.5.1.CAFFEINA-1-osx.zip)
 * [7.4.0.CAFFEINA-1](https://s3-eu-west-1.amazonaws.com/caffeina/tisdk/mobilesdk-7.4.0.CAFFEINA-1-osx.zip)
 * [7.3.1.CAFFEINA-1](https://s3-eu-west-1.amazonaws.com/caffeina/tisdk/mobilesdk-7.3.1.CAFFEINA-1-osx.zip)
